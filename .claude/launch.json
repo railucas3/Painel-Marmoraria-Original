@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "frontend",
+      "runtimeExecutable": "C:\\Users\\tedsa\\vitewrap.cmd",
+      "runtimeArgs": [],
+      "port": 5174
+    },
+    {
+      "name": "frontend-ori",
+      "runtimeExecutable": "C:\\Users\\tedsa\\vitewrap-ori.cmd",
+      "runtimeArgs": [],
+      "port": 5176
+    }
+  ]
+}
